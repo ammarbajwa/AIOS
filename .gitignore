@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+
+# Local build and test output
+/bin/
+coverage.out
+
+# Private planning and learner state
+/docs/AIOS_ORCHESTRATION_CONTRACT.md
+/learning/progress/
